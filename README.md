@@ -26,7 +26,7 @@ Desenvolver um modelo de machine learning para prever vendas de lojas com base e
 
 1. Clone o repositório:
 ```bash
-git clone https://github.com/seu-usuario/store-sales-forecasting.git
+git clone https://github.com/david-matias/store-sales-forecasting.git
 Instale as dependências:
 
 bash
